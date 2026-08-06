@@ -4,6 +4,8 @@
 
 A Rubik's cube solver in Go. The cube lives as plain data in a headless core, solved nine different ways, with an optional 3D visualizer and a LEGO Mindstorms EV3 driver.
 
+![rubix solving](https://raw.githubusercontent.com/danielriddell21/rubix/trunk/docs/demos/cycle-solver.gif)
+
 A port and extension of two "Coding Adventure" videos by Sebastian Lague:
 
 - [Solving the Rubik's Cube](https://www.youtube.com/watch?v=fy0HRViXZnE)

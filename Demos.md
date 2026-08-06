@@ -54,9 +54,7 @@ fan out a row of windows, drive the camera from any one of them, and give each a
 solver to compare side by side.
 
 Because the windows are separate OS processes, the built-in recorder (which captures one
-window) can't film this â€” the clip below is a screen recording.
-
-![multi-window](https://raw.githubusercontent.com/danielriddell21/rubix/trunk/docs/demos/multi-window.gif)
+window) can't film this.
 
 ### Recording note
 The single-window grid still exists for the GIF recorder (`just demos`): with `--record`,
