@@ -1,6 +1,6 @@
 # rubix
 
-> *n.* the unscrambling of the cube — modelled as data, solved in code.
+> *rubix* — the cube as data, solved in code.
 
 A Rubik's cube solver in Go. The cube lives as plain data in a headless core, solved nine different ways, with an optional 3D visualizer and a LEGO Mindstorms EV3 driver.
 
