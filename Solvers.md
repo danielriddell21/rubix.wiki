@@ -16,7 +16,7 @@ The nine solvers retrace the progression of the two source videos, from a naive 
 
 ## Choosing one
 
-`multi` is the default choice when you want the shortest solution. `prune` is the fastest of the guaranteed solvers, but needs its tables built first — see [rubix gen-tables](rubix-gen-tables).
+`multi` is the default choice when you want the shortest solution. `prune` is the fastest of the guaranteed solvers, but needs its tables built first — see [rubix gen-tables](CLI).
 
 The early solvers are kept deliberately: `greedy`, `sandwich` and `oriented` do **not** always solve the cube, and that is the point — they show why the later reductions are needed.
 
@@ -27,7 +27,7 @@ rubix solvers
 rubix solvers --format json
 ```
 
-See [rubix solvers](rubix-solvers).
+See [rubix solvers](CLI).
 
 ## Using one
 
@@ -35,4 +35,4 @@ See [rubix solvers](rubix-solvers).
 rubix solve --input <54-chars> --strategy multi
 ```
 
-See [rubix solve](rubix-solve).
+See [rubix solve](CLI).

@@ -4,10 +4,7 @@ A short animated GIF for each keybind in the 3D visualizer
 (`go run -tags ebiten ./cmd/rubix view`). The visualizer is self-driving â€” it scrambles and
 solves on its own â€” and these clips show what each key does on top of that.
 
-Regenerate every GIF with [`just demos`](../justfile) (needs the `ebiten` build and a display;
-each clip uses `--seed 1` so they reproduce). The recordings are produced by the visualizer's
-own frame recorder via the `--record`, `--record-frames`, `--record-fps`, `--record-scale` and
-`--record-keys` flags.
+Regenerate every GIF with `just demos`. The clips are rendered headlessly through the software canvas — no window, no display, no `ebiten` build tag — and are defined in [`tools/demogen`](https://github.com/danielriddell21/rubix/tree/trunk/tools/demogen), each with a fixed seed so they reproduce.
 
 ## `space` â€” unfold to a flat net
 Morphs the cube between its solid 3D form and a flat unfolded net.
@@ -53,12 +50,9 @@ move list all mirror across the windows, and `r` re-scrambles every window at on
 fan out a row of windows, drive the camera from any one of them, and give each a different
 solver to compare side by side.
 
-Because the windows are separate OS processes, the built-in recorder (which captures one
-window) can't film this.
+Because the windows are separate OS processes, a single headless render cannot capture them together.
 
-### Recording note
-The single-window grid still exists for the GIF recorder (`just demos`): with `--record`,
-`+`/`-` grow/shrink an in-window grid and `tab` focuses a cell (single-process, so the
-per-keybind demos above stay reproducible). That recorded grid looks like this:
+### The comparison grid
+`tools/demogen` also renders a single-process grid of cubes, each running a different solver, so they can be compared side by side in one reproducible clip:
 
-![compare grid (recorder)](https://raw.githubusercontent.com/danielriddell21/rubix/trunk/docs/demos/compare.gif)
+![comparison grid](https://raw.githubusercontent.com/danielriddell21/rubix/trunk/docs/demos/compare.gif)

@@ -83,7 +83,7 @@ Open the self-driving visualizer. It scrambles and solves on its own.
 
 | Flag | Default | Description |
 |---|---|---|
-| `--seed <n>` | `0` | Scramble seed. `0` is random each run; set it for reproducible recordings |
+| `--seed <n>` | `0` | Scramble seed. `0` is random each run; set it to replay the same scrambles |
 
 Needs the `ebiten` build tag:
 
